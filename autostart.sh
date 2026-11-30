@@ -43,3 +43,4 @@
 
 # inhibit by audio
 # sway-audio-idle-inhibit >/dev/null 2>&1 &
+noctalia >/dev/null 2>&1 &
